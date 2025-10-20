@@ -3,16 +3,11 @@ words = {
     'key': 'unique identifier in a dictionary', 
     'elif': 'additional if-statement',
     'list': 'ordered collection of items',
-     'tuples': 'unchangeable list',
-} # type: ignore
+    'tuples': 'unchangeable list',
+    'new value': 'new to the list',
+}
 
-print('dictionary means:')
-print(words['dictionary'] + '\n')
-print('key means:')
-print(words['key'] + '\n')
-print('elif means:')
-print(words['elif'] + '\n')
-print('list means:')
-print(words['list'] + '\n')
-print('tuples means:')
-print(words['tuples'] + '\n')
+
+ 
+for key, value in words.items():
+    print(f"{key}: {value}")

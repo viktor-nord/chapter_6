@@ -30,3 +30,17 @@ for lang in favorite_languages.values():
 
 for lang in set(favorite_languages.values()):
     print(f"SET: The following languages have been mentioned: {lang.title()}.")
+
+print('------')
+
+new_people = ['jen', 'bob', 'john', 'phil', 'mike', 'anna']
+
+for person in new_people:
+    if person in favorite_languages.keys():
+        print(f"Thank you for taking the poll, {person.title()}.")
+    else:
+        print(f"{person.title()}, please take our poll!")
+
+print('------')
+
+print(favorite_languages.keys())

@@ -1,13 +1,38 @@
-alien_0 = {'color': 'green', 'points': 5, 'speed': 2}
+alien_0 = {'color': 'green', 'points': 5,}
+alien_1 = {'color': 'red', 'points': 15,}
+alien_2 = {'color': 'yellow', 'points': 50,}
 
-points = alien_0['points']
-alien_0['x_position'] = 0
-alien_0['y_position'] = 25
-alien_0['color'] = 'yellow'
-alien_0['x_position'] += alien_0['speed']
+aliens = [alien_0, alien_1, alien_2]
 
-del alien_0['color']
+print(aliens)
 
-alien_color = alien_0.get('color')
+aliens_2 = [
+    {'color': 'green', 'points': 5,},
+    {'color': 'red', 'points': 15,},
+    {'color': 'yellow', 'points': 50,}
+]
 
-print(alien_color)
+print(aliens_2)
+
+aliens_3 = []
+for alien_number in range(10):
+    if alien_number < 3:
+        new_alien = {'color': 'green', 'points': 5, 'speed': 'slow',}
+    elif alien_number < 6:
+        new_alien = {'color': 'yellow', 'points': 10, 'speed': 'medium',}
+    else:
+        new_alien = {'color': 'red', 'points': 15, 'speed': 'fast',},
+    aliens_3.append(new_alien)
+
+#for alien in aliens_3[:5]:
+#    if alien['color'] == 'green':
+#        alien['color'] = 'yellow'
+#        alien['points'] = 10
+#        alien['speed'] = 'medium'
+#    elif alien['color'] == 'yellow':
+#        alien['color'] = 'red'
+#        alien['points'] = 15
+#        alien['speed'] = 'fast'
+
+for alien in aliens_3:
+    print(alien)
